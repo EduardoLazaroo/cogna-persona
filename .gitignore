@@ -1,4 +1,8 @@
 venv/
 .env
+!.env.example
 __pycache__/
 *.pyc
+PASSO_A_PASSO.txt
+.venv/
+.DS_Store
