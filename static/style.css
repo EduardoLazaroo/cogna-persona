@@ -210,7 +210,7 @@ header.header {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-width: 600px;
+  min-width: 0;
 }
 
 .chat-header {
