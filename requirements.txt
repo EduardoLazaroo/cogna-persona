@@ -41,7 +41,7 @@ pydantic_core==2.33.2
 PyMySQL==1.1.1
 pytesseract==0.3.13
 python-dotenv==1.1.0
-pywin32==310
+pywin32==310; sys_platform == "win32"
 PyYAML==6.0.2
 qdrant-client==1.14.2
 regex==2024.11.6
