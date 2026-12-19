@@ -81,10 +81,8 @@ def process_interaction(data):
     )
 
     formatted_vector_memories = [f"(memória relevante) {mem['text']}" for mem in vector_memories_raw]
-    print(f"[DEBUG] Memórias vetoriais selecionadas (score >= 0.3): {len(formatted_vector_memories)}")
 
     full_context = "\n".join(formatted_vector_memories + formatted_sql_history)
-    print("\n[DEBUG] Full context being used:\n" + full_context + "\n")
 
     personality = npc.get("personality", "")
 

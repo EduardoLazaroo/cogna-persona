@@ -60,8 +60,6 @@ def interact_npc():
     new_mood = result.get("mood", "estável")
     html = result.get("html")
 
-    print(f"Interação processada de {sender} para {receiver}")
-
     story_entry = f"{sender}: {message}\n{receiver}: {response_text}"
     save_story_entry(story_entry, npc_name=receiver)
 

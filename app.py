@@ -11,7 +11,7 @@ def create_app():
     CORS(app)
     app.register_blueprint(npcverse_bp)
 
-    # init_qdrant() is opcional em startup; será tentado sob demanda nas funções Qdrant
+    # O Qdrant é inicializado sob demanda pelas funções de memória (services/qdrant_service.py)
 
     @app.route('/')
     def index():
