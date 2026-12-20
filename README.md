@@ -1,5 +1,7 @@
 # NPCVerse — NPCs com memória vetorial e estado emocional
 
+![NPCVerse — NPCs com memória vetorial e estado emocional](docs/thumbnail.webp)
+
 Aplicação web para criar NPCs (personagens não jogáveis) e conversar com eles. Cada personagem lembra das conversas anteriores, por meio de memória vetorial no Qdrant e histórico no MySQL, e muda de emoção e humor ao longo do diálogo.
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
